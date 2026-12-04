@@ -1,0 +1,6 @@
+VGIT activity notes
+===================
+Owner: Abhinav Kuri
+Repository: Placement-Management-System
+Purpose: Practice selective staging, branch collaboration, recovery, rebasing, and release management.
+All student, company, and job records in this repository are fictional examples.
