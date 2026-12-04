@@ -1,3 +1,3 @@
 # Release Policy
 
-Release cadence: publish a stable release after review.
+Release cadence: publish only after automated and manual review.
