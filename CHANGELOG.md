@@ -2,6 +2,9 @@
 
 All user-facing changes to the Placement Management System are recorded here.
 
-## Unreleased
+## 1.0.0 - 2026-12-04
 
-- Add verified placement eligibility, student profiles, and company job postings.
+- Add student-profile and company/job-posting models.
+- Verify academic thresholds, backlog limits, and required skills.
+- Add a runnable placement eligibility demonstration.
+- Document the release workflow and review policy.
