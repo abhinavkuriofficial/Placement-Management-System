@@ -1,0 +1,11 @@
+Company profile record
+======================
+Company ID: CMP-020
+Name: Northstar Analytics (fictional sample)
+Sector: Data and software services
+Location: Bengaluru, India
+Recruitment contact: hiring@example.com
+Open roles: Graduate Software Engineer, Data Analyst Intern
+Minimum CGPA: 7.0 / 10
+Maximum active backlogs: 0
+Notes: Sample data only; no real company contact details are used.
