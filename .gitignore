@@ -1,0 +1,6 @@
+*.log
+*.tmp
+.env
+build/
+__pycache__/
+.vscode/
