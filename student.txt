@@ -15,7 +15,7 @@ Portfolio: https://example.edu/aanya-mehta
 Coursework: Data structures, databases, software engineering
 Teamwork: Two academic group projects
 Profile reviewed: 2026-11-20
-Eligibility status: Pending verification
+Eligibility status: Eligible (academic and skills checks passed)
 Profile contact: aanya.mehta@example.edu
 Profile completeness: 8 of 10 required fields
 Notes: Sample data for the Placement Management System activity.
