@@ -20,8 +20,13 @@ def validate_application_eligibility(result) -> None:
 
 
 def normalize_status(status: str) -> str:
-    """Return a lowercase status label."""
-    return status.lower()
+    """Normalize and validate an application status label."""
+    if not isinstance(status, str):
+        raise ValueError("Application status must be text.")
+    normalized = " ".join(status.strip().lower().replace("_", " ").split())
+    if normalized not in VALID_APPLICATION_STATUSES:
+        raise ValueError(f"Unknown application status: {status!r}")
+    return normalized
 
 
 _ALLOWED_NEXT = {
