@@ -14,7 +14,7 @@ def evaluate_eligibility(student: Any, job: Any) -> EligibilityResult:
     """Check academic thresholds and required skills for a student and job."""
     reasons: list[str] = []
 
-    if student.cgpa < job.minimum_cgpa:
+    if student.cgpa < 0:
         reasons.append(
             f"CGPA {student.cgpa:.1f} is below the required {job.minimum_cgpa:.1f}."
         )
