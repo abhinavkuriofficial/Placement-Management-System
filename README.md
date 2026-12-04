@@ -1,4 +1,7 @@
-# College Placement Management System - Student Profiles
+# College Placement Management System
+
+Student profile contribution: registration and profile validation.
+Company and jobs contribution: job posting models and validation.
 
 An educational project for managing student profiles, company job postings, and placement applications. This repository is also the working record for the Advanced Git and GitHub hands-on activity.
 
