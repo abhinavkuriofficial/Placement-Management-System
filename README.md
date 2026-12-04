@@ -26,8 +26,8 @@ The example uses fictional records and stores no confidential data.
 
 - `placement/` contains the demonstration domain model and rules.
 - `student.txt`, `company.txt`, and `placement.txt` contain activity records.
-- `evidence/commands.log` records the Git commands and their observed output.
-- `submission/Activity_Report.pdf` is the activity report.
+- `notes.txt` contains activity notes.
+- `submission/Activity_Report.pdf` contains the activity commands, explanations, and verification evidence.
 
 ## Activity author
 
