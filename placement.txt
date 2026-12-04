@@ -1,0 +1,10 @@
+Placement application record
+============================
+Application ID: APP-7001
+Student ID: STU-1042
+Company ID: CMP-020
+Role: Graduate Software Engineer
+Submitted: 2026-12-04
+Current status: Submitted
+Eligibility: Pending verification
+Next action: Verify academic criteria, then route the application to the recruiter.
