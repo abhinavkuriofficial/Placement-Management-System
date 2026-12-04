@@ -2,12 +2,27 @@ Student profile record
 ======================
 Student ID: STU-1042
 Name: Aanya Mehta (fictional sample)
-Program: B.Tech Computer Science
+Program: B.Tech Computer Science and Engineering
 Graduation year: 2027
 CGPA: 8.4 / 10
 Backlogs: 0
 Skills: Python, SQL, Git
+Certifications: Introductory Python and database fundamentals
+Project: Campus event registration portal (academic project)
+Communication: Written and verbal
+Availability: Full-time from July 2027
+Portfolio: https://example.edu/aanya-mehta
+Coursework: Data structures, databases, software engineering
+Teamwork: Two academic group projects
+Profile reviewed: 2026-11-20
 Eligibility status: Pending verification
 Profile contact: aanya.mehta@example.edu
 Profile completeness: 8 of 10 required fields
 Notes: Sample data for the Placement Management System activity.
+Preferred work mode: Hybrid
+Preferred location: Bengaluru or remote
+Interview availability: Weekdays after 14:00 IST
+Placement advisor review: Not started
+Consent for recruiter sharing: Awaiting student confirmation
+Preferred role: Graduate Software Engineer
+Record version: 1
