@@ -10,6 +10,7 @@ An educational project for managing student profiles, company job postings, and 
 - Register and validate student profiles.
 - Maintain company and job-posting information.
 - Evaluate placement eligibility and track applications.
+- Preview status-specific notification messages.
 
 ## Quick start
 
