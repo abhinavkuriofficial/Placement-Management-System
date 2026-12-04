@@ -1,4 +1,4 @@
-# College Placement Management System
+# College Placement Management System - Company and Jobs
 
 An educational project for managing student profiles, company job postings, and placement applications. This repository is also the working record for the Advanced Git and GitHub hands-on activity.
 
